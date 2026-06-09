@@ -1,0 +1,7 @@
+youtube-transcript-api
+google-generativeai
+langchain
+langchain-google-genai
+langgraph
+streamlit
+python-dotenv
